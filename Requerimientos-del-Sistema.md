@@ -7,38 +7,33 @@ Este documento define los **requerimientos funcionales y no funcionales** del si
 
 Los requerimientos funcionales describen las funciones que el sistema **debe realizar** para cumplir con los objetivos del proyecto.
 
-| ID | Requerimiento Funcional | Descripción |
-|----|--------------------------|--------------|
-| **RF01** | Registro de usuarios voluntarios | Permitir el registro de nuevos voluntarios con nombre, documento, correo, contraseña y habilidades. |
-| **RF02** | Validación de correo electrónico | El sistema debe enviar un correo de verificación al registrarse para confirmar la cuenta. |
-| **RF03** | Inicio de sesión y autenticación segura | Permitir a los usuarios iniciar sesión con sus credenciales verificadas y cifradas. |
-| **RF04** | Recuperación de contraseña | Permitir recuperar el acceso mediante enlace de restablecimiento enviado por correo. |
-| **RF05** | Gestión de voluntarios (Administrador) | El administrador puede crear, editar, eliminar o suspender cuentas de voluntarios. |
-| **RF06** | Gestión de actividades | Permitir crear, editar y eliminar actividades con nombre, descripción, lugar, fecha, hora y cupo. |
-| **RF07** | Inscripción en actividades | Los voluntarios pueden visualizar y unirse a actividades disponibles. |
-| **RF08** | Confirmación de participación | El sistema debe solicitar confirmación del voluntario antes del evento. |
-| **RF09** | Control de asistencia | El administrador puede marcar asistencia de los voluntarios en las actividades realizadas. |
-| **RF10** | Historial de voluntariado | Guardar un registro de las actividades realizadas, fechas y horas de servicio. |
-| **RF11** | Evaluación de actividades | Permitir a los voluntarios calificar las actividades o dejar comentarios. |
-| **RF12** | Gestión de roles y permisos | Diferenciar permisos entre administrador, coordinador y voluntario. |
-| **RF13** | Notificaciones automáticas | Enviar correos o alertas sobre nuevas actividades, recordatorios o cambios. |
-| **RF14** | Notificaciones internas (in-app) | Mostrar notificaciones dentro del panel de usuario. |
-| **RF15** | Gestión de categorías de actividades | Clasificar actividades por tipo (ambiental, social, educativo, etc.). |
-| **RF16** | Búsqueda de actividades | Permitir filtrar actividades por palabra clave, categoría o fecha. |
-| **RF17** | Calendario de actividades | Visualizar todas las actividades en un calendario interactivo. |
-| **RF18** | Panel de administración | Mostrar métricas de voluntarios activos, actividades realizadas y horas totales. |
-| **RF19** | Exportar reportes | Permitir exportar los reportes en formato PDF o Excel. |
-| **RF20** | Gestión de comunicación | Enviar mensajes o correos directos desde la plataforma a los voluntarios. |
-| **RF21** | Gestión de organizaciones asociadas | Permitir registrar varias ONG o grupos bajo un mismo sistema. |
-| **RF22** | Multisesión controlada | Prevenir el acceso simultáneo desde múltiples dispositivos con la misma cuenta. |
-| **RF23** | Gestión de perfil de voluntario | El usuario puede modificar sus datos personales, habilidades y foto de perfil. |
-| **RF24** | Carga de documentos | Permitir subir documentos como certificados, hojas de vida o permisos. |
-| **RF25** | Validación de datos obligatorios | El sistema debe validar los campos requeridos antes de guardar información. |
-| **RF26** | Sistema de comentarios y feedback | Permitir al administrador recibir sugerencias o reclamos de los voluntarios. |
-| **RF27** | Historial de notificaciones | Guardar y mostrar todas las notificaciones enviadas a cada usuario. |
-| **RF28** | Auditoría del sistema | Registrar en logs todas las acciones críticas (inicio de sesión, cambios, eliminaciones). |
-| **RF29** | Gestión de sesiones activas | Cerrar automáticamente sesiones inactivas tras un tiempo definido. |
-| **RF30** | Integración con APIs externas | Permitir conectarse a APIs de correo, mapas (Google Maps), o redes sociales para difusión. |
+| **ID** | **Requerimiento Funcional** | **Descripción** |
+|:------:|:-----------------------------|:----------------|
+| RF01 | Login de usuario | El sistema debe permitir el inicio de sesión para garantizar la seguridad y personalización del acceso. |
+| RF02 | Roles de usuario | Deben existir roles (administrador, coordinador y voluntario), cada uno con permisos distintos. |
+| RF03 | Registro de voluntarios | El voluntario podrá registrarse en la plataforma con sus datos personales. |
+| RF04 | Actualización de perfil | El voluntario podrá modificar y actualizar su información personal. |
+| RF05 | Inscripción a actividades | El voluntario podrá inscribirse en las actividades disponibles. |
+| RF06 | Historial de participación | El voluntario podrá consultar su historial de participación en actividades. |
+| RF07 | Certificados de participación | El voluntario podrá descargar certificados de sus actividades completadas. |
+| RF08 | Creación de actividades | El coordinador podrá crear nuevas actividades con nombre, fecha, lugar y cupos. |
+| RF09 | Modificación de actividades | El administrador o coordinador podrá editar o eliminar actividades existentes. |
+| RF10 | Aprobación de inscripciones | El coordinador podrá aprobar o rechazar las inscripciones de voluntarios. |
+| RF11 | Registro de asistencia | El coordinador podrá registrar la asistencia de los voluntarios en las actividades. |
+| RF12 | Generación de reportes | El administrador o coordinador podrá generar reportes de participación. |
+| RF13 | Notificaciones automáticas | Los voluntarios recibirán notificaciones sobre nuevas actividades y recordatorios. |
+| RF14 | Cancelación de participación | El voluntario podrá cancelar su participación antes del inicio de la actividad. |
+| RF15 | Subida de evidencias | El voluntario podrá subir fotos o documentos como evidencia de su participación. |
+| RF16 | Control de cupos | Cada actividad tendrá un límite de participantes definido por el coordinador. |
+| RF17 | Validación de inscripciones | El sistema impedirá nuevas inscripciones una vez se alcance el cupo máximo. |
+| RF18 | Confirmación de asistencia | Se incluirá un mecanismo digital o manual para verificar asistencia. |
+| RF19 | Evaluación de voluntarios | El coordinador podrá calificar y comentar la participación de los voluntarios. |
+| RF20 | Reporte individual | Los voluntarios podrán ver un informe con horas, evaluaciones y actividades completadas. |
+| RF21 | Estadísticas globales | El administrador podrá visualizar estadísticas generales de participación. |
+| RF22 | Comunicación interna | Los usuarios podrán comunicarse mediante un chat o bandeja de mensajes. |
+| RF23 | Registro de evidencias | El sistema permitirá a los coordinadores registrar observaciones y notas adicionales. |
+| RF24 | Autenticación segura | El sistema implementará un método de autenticación interna para todos los usuarios. |
+| RF25 | Trazabilidad | El sistema registrará las acciones importantes para mantener un historial de auditoría. |
 
 
 
@@ -46,30 +41,20 @@ Los requerimientos funcionales describen las funciones que el sistema **debe rea
 
 Los requerimientos no funcionales describen las **características de calidad** del sistema, como rendimiento, seguridad, usabilidad y mantenimiento.
 
-| ID | Requerimiento No Funcional | Descripción |
-|----|-----------------------------|--------------|
-| **RNF01** | Usabilidad | La interfaz debe ser sencilla, clara y fácil de usar para usuarios sin conocimientos técnicos. |
-| **RNF02** | Accesibilidad | Cumplir pautas de accesibilidad (WCAG 2.1) para personas con discapacidad visual o motora. |
-| **RNF03** | Rendimiento | El sistema debe responder en menos de 3 segundos para operaciones comunes. |
-| **RNF04** | Seguridad de datos | Las contraseñas deben almacenarse cifradas (bcrypt, JWT). |
-| **RNF05** | Disponibilidad | La plataforma debe estar disponible el 99% del tiempo mensual. |
-| **RNF06** | Escalabilidad | Permitir agregar nuevas funcionalidades sin reestructurar el código base. |
-| **RNF07** | Compatibilidad | Debe funcionar correctamente en los principales navegadores (Chrome, Firefox, Edge, Safari). |
-| **RNF08** | Mantenibilidad | El código debe estar documentado y seguir una arquitectura MVC o similar. |
-| **RNF09** | Confiabilidad | El sistema debe recuperarse ante fallos menores sin pérdida de datos. |
-| **RNF10** | Backup automático | Se deben realizar copias de seguridad automáticas de la base de datos cada 24 horas. |
-| **RNF11** | Portabilidad | El sistema debe poder desplegarse fácilmente en servicios como Vercel, Render o AWS. |
-| **RNF12** | Privacidad | Cumplir la Ley de Protección de Datos Personales (Ley 1581 de 2012 - Colombia). |
-| **RNF13** | Auditabilidad | El sistema debe permitir rastrear cambios importantes mediante logs de auditoría. |
-| **RNF14** | Escalabilidad horizontal | La arquitectura debe permitir balanceo de carga si la cantidad de usuarios crece. |
-| **RNF15** | Integración continua (CI/CD) | El sistema debe soportar integración y despliegue continuo mediante GitHub Actions o similar. |
-| **RNF16** | Respaldo en la nube | Los archivos subidos deben almacenarse en un servicio seguro (Cloudinary o AWS S3). |
-| **RNF17** | Soporte multilenguaje (opcional) | El sistema debe poder traducirse fácilmente a otros idiomas. |
-| **RNF18** | Tolerancia a fallos | El sistema debe seguir operativo ante fallos parciales en el backend o base de datos. |
-| **RNF19** | Autenticación moderna | Implementar OAuth 2.0 o JWT para sesiones seguras. |
-| **RNF20** | Pruebas automatizadas | El sistema debe tener tests unitarios y de integración con Jest o Mocha. |
-
-
+| **ID** | **Requerimiento No Funcional** | **Descripción** |
+|:------:|:-------------------------------|:----------------|
+| RNF01 | Seguridad de datos | Los datos personales deben ser protegidos mediante cifrado y protocolos seguros. |
+| RNF02 | Cumplimiento legal | La información se gestionará conforme a la Ley de Protección de Datos Personales. |
+| RNF03 | Usabilidad | La interfaz debe ser intuitiva, simple y accesible para todos los usuarios. |
+| RNF04 | Compatibilidad multiplataforma | El sistema debe funcionar correctamente en dispositivos móviles, tabletas y computadoras. |
+| RNF05 | Diseño responsive | La interfaz debe adaptarse automáticamente a distintos tamaños de pantalla. |
+| RNF06 | Disponibilidad | El sistema debe tener una disponibilidad mínima del 95%. |
+| RNF07 | Rendimiento | El tiempo de respuesta ante acciones del usuario no debe superar los 3 segundos. |
+| RNF08 | Registro de actividad | El sistema debe guardar un log de todas las acciones realizadas por los usuarios. |
+| RNF09 | Seguridad de la base de datos | La información debe almacenarse en una base de datos protegida y optimizada. |
+| RNF10 | Integración con APIs | El sistema debe poder conectarse con servicios externos (correo, mapas, almacenamiento). |
+| RNF11 | Escalabilidad | La arquitectura debe permitir el crecimiento sin afectar el rendimiento. |
+| RNF12 | Mantenibilidad | El código fuente debe estar documentado y estructurado para facilitar futuras mejoras. |
 
 ## Notas Finales
 Estos requerimientos servirán como base para el **diseño, desarrollo y validación** de la plataforma.  
