@@ -22,6 +22,7 @@ El sistema está compuesto por dos tipos principales de usuarios:
 | Rol | Descripción |
 |-----|--------------|
 | **Administrador** | Gestiona voluntarios, crea actividades y controla los registros del sistema. |
+| **Coordinador** | Hace una gestion general de actividades, aprobacion, asistencia y reportes 
 | **Voluntario** | Se registra, participa en actividades y consulta su historial de participación. |
 
 
@@ -54,4 +55,4 @@ El sistema busca ser una herramienta escalable y accesible, enfocada en:
 - Programas universitarios de voluntariado.  
 - Proyectos sociales y comunitarios.  
 
-> 🌍 *Esta plataforma tiene como propósito fomentar la participación ciudadana y optimizar la gestión del voluntariado mediante el uso de tecnología moderna y accesible.*
+> *Esta plataforma tiene como propósito fomentar la participación ciudadana y optimizar la gestión del voluntariado mediante el uso de tecnología moderna y accesible.*
