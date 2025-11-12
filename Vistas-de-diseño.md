@@ -11,4 +11,4 @@
 # 4. Diagrama de desarrollo
 
 
-![diagrama_wrapper](https://github.com/user-attachments/assets/3d98faca-9e03-4dbc-885a-f6d1ad0f1e39)
+<img width="4096" height="1986" alt="Diagrama de desarrollo" src="https://github.com/user-attachments/assets/80943c54-a7a6-497f-891c-451dab3ca6d4" />
