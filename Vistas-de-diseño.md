@@ -7,4 +7,4 @@
 
 
 # Diagrama de clases
-<img width="2315" height="4096" alt="Diagrama de clases - Voluntariado " src="https://github.com/user-attachments/assets/683d2028-8599-4af5-91c1-f734cd1106ca" />
+![Diagrama de clasesjpg](https://github.com/user-attachments/assets/e5461a3e-352a-4884-b588-7a686e66655c)
