@@ -11,4 +11,5 @@
 ![Diagrama de clasesjpg](https://github.com/user-attachments/assets/e5461a3e-352a-4884-b588-7a686e66655c)
 
 # 4. Diagrama de desarrollo
-![Diagrama de desarrollo](https://github.com/user-attachments/assets/008b0852-b2a6-4e43-8f8b-b5ada00682fb)
+
+<img width="4096" height="1986" alt="Diagrama de desarrollo" src="https://github.com/user-attachments/assets/2428831d-e16f-4a75-a655-f7bec37622ce" />
