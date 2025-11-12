@@ -3,7 +3,7 @@
 
 # Diagrama de componenetes
 
-<img width="2316" height="782" alt="diagrama_componentes" src="https://github.com/user-attachments/assets/34ed9fce-5e43-4f5c-bf21-218d80ea590a" />
+
 
 
 # Diagrama de clases
