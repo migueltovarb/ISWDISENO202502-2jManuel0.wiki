@@ -2,9 +2,7 @@
 ![Voluntariado diagrama de contexto](https://github.com/user-attachments/assets/6e70c179-0a92-470a-8864-0c487dad9da6)
 
 # 2. Diagrama de componenetes
-
-
-<img width="2316" height="782" alt="diagrama_componentes" src="https://github.com/user-attachments/assets/53162662-03d2-437f-a395-4effe2e9dbf4" />
+<img width="1041" height="570" alt="Diagrama de componentes" src="https://github.com/user-attachments/assets/63bce794-2f0b-4d21-a165-88199e092c0a" />
 
 
 # 3. Diagrama de clases
