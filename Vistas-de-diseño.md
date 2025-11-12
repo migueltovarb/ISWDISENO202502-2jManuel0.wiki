@@ -10,4 +10,5 @@
 
 # 4. Diagrama de desarrollo
 
-<img width="4096" height="1986" alt="Diagrama de desarrollo" src="https://github.com/user-attachments/assets/2428831d-e16f-4a75-a655-f7bec37622ce" />
+
+<img width="8192" height="3972" alt="diagrama_ultra_resolucion" src="https://github.com/user-attachments/assets/95d8ae27-1b7b-472d-be60-aa4be8e64a34" />
