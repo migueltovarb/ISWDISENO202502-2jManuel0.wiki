@@ -1,3 +1,5 @@
+# 1.Esenarios de calidad
+
 | Nº | Atributo de Calidad | Estímulo | Respuesta Esperada | Medida |
 |----|----------------------|-----------|--------------------|---------|
 | 1 | **Seguridad** | Un usuario intenta acceder con credenciales incorrectas. | El sistema rechaza el acceso, muestra un mensaje de error y registra el intento fallido. | No se expone información sensible; tres intentos fallidos bloquean temporalmente la cuenta. |
