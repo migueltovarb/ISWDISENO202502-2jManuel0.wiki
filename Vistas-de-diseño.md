@@ -13,5 +13,5 @@
 
 <img width="4096" height="1986" alt="Diagrama de desarrollo" src="https://github.com/user-attachments/assets/80943c54-a7a6-497f-891c-451dab3ca6d4" />
 
-# 4. Diagrama de despliege 
+# 5. Diagrama de despliege 
 <img width="3410" height="1087" alt="Diagrama de despliege" src="https://github.com/user-attachments/assets/de03281e-c1c3-41d3-a972-a87ad758d8c2" />
