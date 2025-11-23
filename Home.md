@@ -47,9 +47,9 @@ Desarrollar una plataforma web y móvil que facilite el **registro, gestión y s
 
 - **Frontend:** React.js / Next.js  
 - **Backend:** Node.js (Express)  
-- **Base de datos:** PostgreSQL o MongoDB  
+- **Base de datos:** MongoDB  
 - **Almacenamiento:** Cloudinary o Firebase Storage  
-- **Hosting:** Vercel o Render  
+- **Hosting:** Railway - https://voluntariado.up.railway.app
 - **Control de versiones:** GitHub  
 
 
