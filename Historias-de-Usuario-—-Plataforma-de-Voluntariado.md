@@ -391,7 +391,37 @@ Cada historia se formula utilizando el formato *Como / Quiero / Para*, y se comp
 --------------------------------------------------------------
 
 | **HU-25** | Como voluntario, quiero recibir confirmación de mi inscripción o cancelación por correo. | - Enviar correo de confirmación inmediata.<br>- Incluir nombre y fecha de la actividad.<br>- Guardar registro del envío. |
+
+--------------------------------------------------------------
+|               INSCRIPCIÓN EXITOSA                          |
+--------------------------------------------------------------
+| Te has inscrito en: Jornada Ambiental                      |
+| Fecha: 15/02/2025                                           |
+| Se envió un correo de confirmación a: juan@gmail.com       |
+--------------------------------------------------------------
+|                 [   IR A MIS ACTIVIDADES   ]               |
+--------------------------------------------------------------
+
+--------------------------------------------------------------
+|              CANCELACIÓN REGISTRADA                        |
+--------------------------------------------------------------
+| Cancelaste tu inscripción a: Jornada Ambiental             |
+| Se envió un correo de notificación.                        |
+--------------------------------------------------------------
+
 | **HU-26** | Como sistema, quiero enviar alertas si una actividad alcanza su cupo máximo. | - Generar notificación automática.<br>- Informar al coordinador responsable.<br>- Bloquear nuevas inscripciones. |
+
+--------------------------------------------------------------
+|                      ALERTA DEL SISTEMA                    |
+--------------------------------------------------------------
+| La actividad "Jornada Ambiental" alcanzó su cupo máximo.   |
+| Nuevas inscripciones han sido bloqueadas.                  |
+--------------------------------------------------------------
+|                 [   ENTENDIDO   ]                          |
+--------------------------------------------------------------
+
+
+
 | **HU-27** | Como administrador, quiero asignar roles a los usuarios para controlar los niveles de acceso. | - Roles: voluntario, coordinador, administrador.<br>- Registrar cambios de roles.<br>- Notificar al usuario del cambio. |
 --------------------------------------------------------------
 |                     ASIGNAR ROLES                          |
@@ -405,9 +435,56 @@ Cada historia se formula utilizando el formato *Como / Quiero / Para*, y se comp
 
 
 | **HU-28** | Como sistema, quiero validar los permisos de cada rol para proteger las funciones críticas. | - Solo administradores pueden modificar datos sensibles.<br>- Validar acceso a módulos según el rol. |
+
+--------------------------------------------------------------
+|                     ACCESO DENEGADO                        |
+--------------------------------------------------------------
+| No tienes permiso para acceder a esta sección.             |
+| Solo usuarios con rol: Administrador.                      |
+--------------------------------------------------------------
+|                 [   REGRESAR   ]                           |
+--------------------------------------------------------------
+
+
 | **HU-29** | Como administrador, quiero tener un registro de las acciones importantes para garantizar trazabilidad. | - Registrar inicio de sesión, edición, eliminación y creación de actividades.<br>- Generar reporte de auditoría. |
+--------------------------------------------------------------
+|                      AUDITORÍA DEL SISTEMA                 |
+--------------------------------------------------------------
+|  Usuario      | Acción               | Fecha / Hora         |
+--------------------------------------------------------------
+|  admin01      | Creó actividad       | 12/02/2025 14:33     |
+|  coord02      | Editó usuario        | 12/02/2025 09:20     |
+|  juan         | Inicio de sesión     | 11/02/2025 20:58     |
+--------------------------------------------------------------
+|              [ EXPORTAR PDF ]  [ EXPORTAR EXCEL ]          |
+--------------------------------------------------------------
+
+
 | **HU-30** | Como usuario, quiero que mi sesión se cierre automáticamente tras un tiempo de inactividad para proteger mi cuenta. | - Cierre automático tras tiempo definido.<br>- Requiere autenticación al volver. |
+--------------------------------------------------------------
+|                     SESIÓN EXPIRADA                        |
+--------------------------------------------------------------
+| Tu sesión ha sido cerrada por inactividad.                |
+| Vuelve a iniciar sesión para continuar.                    |
+--------------------------------------------------------------
+|                [   INICIAR SESIÓN   ]                      |
+--------------------------------------------------------------
+
+
 | **HU-31** | Como administrador, quiero generar copias de seguridad automáticas para proteger la información. | - Backup diario de la base de datos.<br>- Almacenamiento seguro en la nube.<br>- Notificación en caso de error. |
+--------------------------------------------------------------
+|                  COPIAS DE SEGURIDAD                       |
+--------------------------------------------------------------
+| Estado del último backup:  ✔ Correcto                      |
+| Fecha: 12/02/2025 – 03:30 AM                               |
+--------------------------------------------------------------
+| Próximo backup programado:  13/02/2025 – 03:30 AM          |
+--------------------------------------------------------------
+| ( ) Notificar fallos por correo                            |
+--------------------------------------------------------------
+|                  [   EJECUTAR BACKUP AHORA   ]             |
+--------------------------------------------------------------
+
 | **HU-32** | Como administrador, quiero registrar organizaciones para agrupar voluntarios y actividades bajo diferentes ONG. | - Crear, editar y eliminar organizaciones.<br>- Asociar voluntarios y actividades a una ONG.<br>- Mostrar listado de organizaciones registradas. |
 --------------------------------------------------------------
 |                   ORGANIZACIONES REGISTRADAS               |
@@ -423,8 +500,40 @@ Cada historia se formula utilizando el formato *Como / Quiero / Para*, y se comp
 
 
 | **HU-33** | Como administrador, quiero integrar la plataforma con APIs externas (correo, mapas o almacenamiento) para mejorar la experiencia de usuario. | - Conexión con Gmail API, Google Maps o Cloudinary.<br>- Validar claves de API antes de usarlas.<br>- Mostrar error en caso de fallo. |
+--------------------------------------------------------------
+|                   INTEGRACIONES DEL SISTEMA                |
+--------------------------------------------------------------
+| Gmail API Key:        [_______________________]  ( Validar )|
+| Google Maps API Key:  [_______________________]  ( Validar )|
+| Cloudinary Key:       [_______________________]  ( Validar )|
+--------------------------------------------------------------
+|                     [   GUARDAR CAMBIOS   ]                |
+--------------------------------------------------------------
+
+
+
 | **HU-34** | Como sistema, quiero garantizar que los datos personales de los usuarios se almacenen de forma segura y cifrada. | - Cifrado de contraseñas y datos sensibles.<br>- Cumplimiento de la Ley de Protección de Datos.<br>- Acceso solo autorizado mediante roles. |
+--------------------------------------------------------------
+|                  SEGURIDAD Y PRIVACIDAD                    |
+--------------------------------------------------------------
+| Tus datos personales se almacenan cifrados.                |
+| Solo personal autorizado puede acceder a ellos.            |
+| Cumplimos la Ley de Protección de Datos.                  |
+--------------------------------------------------------------
+|                 [   ENTENDIDO   ]                          |
+--------------------------------------------------------------
+
+
+
 | **HU-35** | Como usuario, quiero acceder a la plataforma desde cualquier dispositivo para facilitar mi participación. | - Diseño responsive y adaptable a móviles.<br>- Interfaz funcional en navegadores y tablets. |
+-------------------------------------
+|  MENU ☰                           |
+|         Plataforma Voluntariado   |
+-------------------------------------
+| [ Actividades ]                   |
+| [ Mi Perfil ]                     |
+| [ Historial ]                     |
+-------------------------------------
 
 
 >  **Notas finales:**  
